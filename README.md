@@ -9,19 +9,36 @@
 >
 >watching all things bloom and wither in the world you built for me.
 
+
+>And so I lower my umbrella,
+>
+>walking toward the far end of the rain,
+>
+>letting every drop
+>
+>become a feather on my wings.
+
+>Do you know you're brighter than the sun, and dazzling more and more?
+>
+>Your smile comes pouring in and fills me to the core.
+>
+>Every minute, every second, I am longing to burn for you —
+>
+>a light without an ending, now and evermore.
+
 As long as you like Tianyi too, then we’re good friends!
 
 
 
-## 操作系统请认准
+## My Favorite OS
 
 ![](os.svg)
 
-## 编程工具：
+## Development Tools
 
 ![](devtools.svg)
 
-## 社交媒体：
+## Social Medium
 
 ![](social.svg)
 
